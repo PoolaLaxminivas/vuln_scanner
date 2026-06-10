@@ -1,0 +1,88 @@
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+tr:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.btn-primary {
+  background-color: var(--color-blue);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+}
+
+.btn-primary:hover { background-color: var(--color-blue-hover); }
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+}
+
+.btn-secondary:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.btn-danger {
+  background-color: var(--color-red);
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.btn-danger:hover { background-color: #dc2626; }
+
+button.sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  width: 100%;
+  max-width: 500px;
+  background-color: var(--bg-card);
+  animation: slideIn 0.3s ease-out;
+}
+
+.modal h2 { margin-bottom: 1.5rem; }
+
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.status-badge.completed { background-color: rgba(16, 185, 129, 0.2); color: var(--color-green); }
+.status-badge.running { background-color: rgba(59, 130, 246, 0.2); color: var(--color-blue); }
+.status-badge.failed { background-color: rgba(239, 68, 68, 0.2); color: var(--color-red); }
+.status-badge.pending { background-color: rgba(249, 115, 22, 0.2); color: var(--color-orange); }

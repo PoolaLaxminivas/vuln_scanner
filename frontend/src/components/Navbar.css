@@ -1,0 +1,60 @@
+.navbar {
+  height: 60px;
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.navbar-search input {
+  width: 300px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.user-info {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.nav-btn {
+  background: none;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.logout-btn {
+  background-color: var(--color-red);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+
+.login-btn {
+  background-color: var(--color-blue);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background-color: var(--color-blue-hover);
+}

@@ -1,0 +1,42 @@
+.dashboard h1 {
+  margin-bottom: 2rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.metric-card h3 {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.metric-card .value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: var(--font-mono);
+}
+
+.text-red { color: var(--color-red); }
+.text-orange { color: var(--color-orange); }
+
+.chart-container {
+  padding: 1.5rem;
+}
+
+.chart-container h3 {
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+}
